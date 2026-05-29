@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>DỤNG CỤ THI ĐẤU</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style1.css">
+
+    <!-- JS -->
+    <script src="../js/lib.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container mt-4">
+
+        <h1 class="text-center mb-4">
+            DỤNG CỤ THI ĐẤU
+        </h1>
+
+        <div
+            class="row row-cols-1 row-cols-md-4 g-4"
+            id="product-list">
+
+        </div>
+
+    </div>
+
+    <script>
+
+        for(let i = 0; i < productList.length; i++)
+        {
+            addProduct(
+                productList[i].id,
+                productList[i].name,
+                productList[i].price,
+                productList[i].image,
+                productList[i].type
+            );
+        }
+
+    </script>
+
+</body>
+</html>

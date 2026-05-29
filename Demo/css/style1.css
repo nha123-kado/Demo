@@ -1,0 +1,39 @@
+body{
+    background:#f4f4f4;
+}
+
+
+
+/* INDEX */
+
+.home{
+    margin-top:150px;
+    text-align:center;
+}
+
+.home h1{
+    margin-bottom:30px;
+    color:#b30000;
+    font-weight:bold;
+}
+
+.btn{
+    padding:15px 30px;
+    border-radius:10px;
+}
+
+
+
+/* SHOP */
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+.card img{
+    border-bottom:2px solid #ddd;
+}
